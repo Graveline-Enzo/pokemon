@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import './app.css';
+import './App.css';
 
 const STAT_LABELS = {
   HP: 'HP',
@@ -81,7 +81,6 @@ function StatBar({ label, value, max }) {
 function Pokemon() {
   const [pokemon, setPokemon] = useState([]);
   const [loading, setLoading] = useState(true);
-
   const [search, setSearch] = useState('');
 
   useEffect(() => {
@@ -129,7 +128,6 @@ function Pokemon() {
       </div>
 
       <div className="pokemon-container">
-
         {filteredPokemon.map((p) => {
           const stats = parseStats(p);
           return (
